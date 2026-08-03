@@ -1,13 +1,13 @@
 criaCartao(
-    'Programação',
-    'O que é Python?',
-    'O Python é uma linguagem de programação'
+    'matematica',
+    '15+15?',
+    ' 30'
 )
 
 criaCartao(
     'Geografia',
-    'Qual a capital da França?',
-    'A capital da França é Paris'
+    'Qual o maior pais do mundo?',
+    'Pais com maior terretorio e a Russia'
 )
 
 criaCartao(
